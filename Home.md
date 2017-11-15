@@ -1,0 +1,1 @@
+Based on your learning pattern, curate notes for you from source provided. Generate summaries, prepares questions and invigilates responses.
